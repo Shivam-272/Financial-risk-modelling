@@ -1,0 +1,39 @@
+======================================================================
+FINANCIAL RISK MODELLING - MODEL PERFORMANCE REPORT
+======================================================================
+Dataset size: 6000 rows
+Overall default rate: 0.169
+Features used: ['age', 'annual_income', 'employment_length_years', 'home_ownership_enc', 'loan_purpose_enc', 'state_enc', 'credit_score', 'loan_grade_enc', 'loan_amount', 'loan_term_months', 'interest_rate', 'debt_to_income', 'num_open_accounts', 'num_delinquencies_2yrs', 'revolving_utilization', 'previous_defaults', 'loan_to_income_ratio']
+
+----------------------------------------------------------------------
+MODEL 1: Random Forest Classifier - Loan Default Prediction
+----------------------------------------------------------------------
+
+Accuracy      : 0.7633
+Precision      : 0.3698
+Recall         : 0.5665
+F1-score       : 0.4475
+ROC-AUC        : 0.7745
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Repaid       0.90      0.80      0.85       997
+   Defaulted       0.37      0.57      0.45       203
+
+    accuracy                           0.76      1200
+   macro avg       0.64      0.68      0.65      1200
+weighted avg       0.81      0.76      0.78      1200
+
+
+----------------------------------------------------------------------
+MODEL 2: Random Forest Regressor - Risk Score Prediction
+----------------------------------------------------------------------
+
+Mean Absolute Error (MAE) : 5.84 risk points
+Root Mean Squared Error   : 7.47 risk points
+R-squared (R2 Score)      : 0.7769
+
+======================================================================
+All model artifacts (plots) saved to visuals/ folder.
+======================================================================

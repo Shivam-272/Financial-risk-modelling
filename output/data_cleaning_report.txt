@@ -1,0 +1,17 @@
+Loaded raw dataset: 6072 rows, 20 columns
+Standardized text formatting for columns: ['home_ownership', 'loan_purpose', 'state', 'loan_grade']
+Rows with unparseable dates dropped: 0
+Removed 72 exact duplicate rows
+Removed 0 duplicate rows on business key (application_id)
+Fixed 7 negative 'age' values by taking absolute value
+Flagged 7 impossible credit_score values (>850) as missing for re-imputation
+Imputed 577 missing numeric values using per-loan-grade median
+Imputed 60 missing home_ownership values with mode ('Mortgage')
+
+Final cleaned dataset shape: (6000, 24)
+Remaining missing values total: 0
+Date range: 2023-01-01 to 2024-12-30
+Default rate: 0.169
+Unique loan grades: ['A', 'B', 'C', 'D', 'E', 'F', 'G']
+
+Cleaned dataset saved to: /home/claude/Financial-Risk-Modelling-Analytics/dataset/cleaned_loan_data.csv
